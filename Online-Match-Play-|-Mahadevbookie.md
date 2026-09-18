@@ -1,7 +1,7 @@
 Online match play has become a convenient way for sports enthusiasts to follow cricket matches, explore match information, and understand different market options from digital platforms. Mahadevbookie provides information related to online match play, including cricket fixtures, match schedules, live updates, odds, and commonly used betting terms. Users can follow popular formats such as T20, ODI, and international cricket while learning how pre-match and live markets may change throughout a game.
-<img width="176" height="275" alt="image" src="https://github.com/user-attachments/assets/3da8b5f2-4103-4c51-93da-2c98297a30a4" />
-
 
 Understanding online match play involves knowing how match markets work, how odds are displayed, and how live updates can affect available options. [text](https://www.mahadevbookie.site/) aims to present cricket-related information in a straightforward format, helping visitors better understand the terminology and features associated with online sports markets.
 
 Before participating in any online betting activity, users should understand the applicable rules and regulations in their location. It is also important to set personal limits and approach betting responsibly. Online match play should be viewed as entertainment rather than a guaranteed way to make money. Always verify platform information, understand the terms involved, and make decisions based on your own assessment of the available match information.
+<img width="660" height="464" alt="image" src="https://github.com/user-attachments/assets/6f819e75-b67f-47f2-ab3f-5e748dbfd43a" />
+
